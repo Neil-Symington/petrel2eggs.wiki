@@ -1,4 +1,9 @@
-Interpretation uncertainty is quite simply a quantification of our uncertainty about some prediction based on interpreting data. While interpretation uncertainty is often overlooked within earth sciences, it is critically important to consider given how inadequate and noisy our data typically is. Lets take geological modelling as an example. Geological modelling involves classifying an unknowably complex environment into discrete units and modelling their geometry based on surface observations, intersections at boreholes, geophysical models and some understanding of geological processes.
+Interpretation uncertainty is quite simply a quantification of our uncertainty about some prediction based on interpreting data. While interpretation uncertainty is often overlooked within earth sciences, it is critically important to consider given how inadequate and noisy our data typically is. Geological modelling involves classifying an unknowably complex environment into discrete units (i.e. stratigraphy) and modelling their geometry based on various data including surface observations, intersections at boreholes, geophysical models and some understanding of geological processes.
+
+* Epistemic uncertainty: uncertainty due to incomplete understanding
+* Conceptual uncertainty: uncertainty due to the system conceptualisation
+
+## AEM uncertainty
 
 Airborne electromagnetics (AEM) is a powerful and low-cost tool for imaging the conductivity structure of the near subsurface across large areas. AEM is a mature geophysical technique and is used in a range of fields including mineral exploration, groundwater studies and geological mapping. To produce usable information from our AEM data, we use geophysical inversion to produce bulk conductivity models of the subsurface. At Geoscience Australia, we mostly us GA-LEI, which is part of the open-source GA-AEM software suite (https://github.com/GeoscienceAustralia/ga-aem). This inversion is deterministic and produces a single 'best inversion' based on minimising the data misfit and using regularisation to penalise sharp vertical gradients within the models.
 
