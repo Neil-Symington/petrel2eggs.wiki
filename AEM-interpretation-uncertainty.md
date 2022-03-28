@@ -14,7 +14,7 @@ Our natural inclination as geoscientists who are interpreting geoscientific data
 
 ## Interpretation uncertainty
 
-
+So how best to handle uncertainty during geological modelling given the range of uncertainty described above? This question cannot be decoupled from the objectives of the model and the 3D modelling approach, which is beyond the scope of the workflow described in this repository. Instead we are interested in capturing interpretations and interpretation uncertainty so it can be stored in a database and used as part of future modelling studies. The limitations of this are that uncertainty needs to be captured by a 
 
 References
 
