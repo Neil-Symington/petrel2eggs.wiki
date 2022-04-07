@@ -30,6 +30,8 @@ The in the multiplicative and additive uncertainty values depends on the conduct
 
 Finally the code also allows the user to use the AEM layer thickness in the uncertainty equation above. This is marginally more complex to implement but more allows the multiplicative noise to scale with depth in a way that is more appropriate given how we understand AEM signal to attenuate with depth.
 
+A limitation of this approach is that the uncertainty model does not account for variation in the conductance of the overlying material which also attenuates the AEM signal. In terrains with highly variable geology including the conductance in the uncertainty equation might well be worthwhile.
+
 
 References
 
